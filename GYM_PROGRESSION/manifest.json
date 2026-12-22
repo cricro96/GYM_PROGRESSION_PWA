@@ -1,17 +1,1 @@
-{
-  "name": "GYM PROGRESSION",
-  "short_name": "GYM PRO",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0b0d10",
-  "theme_color": "#0b0d10",
-  "description": "Diario allenamento e progressione",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"GYM PROGRESSION 2.0","short_name":"GYM PRO","start_url":"./","scope":"./","display":"standalone","background_color":"#090c0f","theme_color":"#090c0f","description":"Gestione schede, allenamenti e progressione personale","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
